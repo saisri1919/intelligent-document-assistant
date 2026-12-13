@@ -222,3 +222,11 @@ GitHub: https://github.com/saisri1919
 ## Architecture
 
 For the complete system architecture and workflow diagrams, see [ARCHITECTURE.md](ARCHITECTURE.md).
+
+## Screenshots
+
+### Document Upload
+![Document Upload](screenshots/document-upload.png)
+
+### Question Answering
+![Question Answering](screenshots/question-answering.png)
