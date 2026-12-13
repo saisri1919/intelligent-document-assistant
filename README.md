@@ -36,6 +36,8 @@ Built using **Retrieval-Augmented Generation (RAG)**, FAISS vector search, Sente
 
 ## System Architecture
 
+For detailed architecture diagrams and workflows, see [ARCHITECTURE.md](ARCHITECTURE.md).
+
 The application follows a Retrieval-Augmented Generation pipeline.
 
 1. User uploads a PDF document.
@@ -217,4 +219,6 @@ GitHub: https://github.com/saisri1919
 
 ---
 
-*An academic and portfolio project exploring Retrieval-Augmented Generation, semantic search, reranking, and conversational AI.*
+## Architecture
+
+For the complete system architecture and workflow diagrams, see [ARCHITECTURE.md](ARCHITECTURE.md).
